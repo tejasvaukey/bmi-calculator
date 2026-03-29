@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Chrome, Safari, Edge */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+/* input[type="number"] {
+  -moz-appearance: textfield;
+} */
+
+::selection {
+  background-color: #a855f7;
+  color: black;
+}
